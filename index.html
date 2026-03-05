@@ -1,0 +1,39 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="UTF-8" />
+    <title>Unpredictable Maze</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div id="hud">
+      <div id="timerWrapper">
+        <span id="timerLabel">Time Left:</span>
+        <span id="timer">90</span>
+      </div>
+      <div id="stressWrapper">
+        <span id="stressLabel">Stress:</span>
+        <div id="stressContainer">
+          <div id="stressBar"></div>
+        </div>
+      </div>
+    </div>
+
+    <div id="pauseScreen">
+      <h1>PAUSED</h1>
+      <p>Press P to Resume</p>
+    </div>
+
+    <div id="startScreen">
+      <h1>UNPREDICTABLE</h1>
+      <p>Reach the end before time runs out.</p>
+      <p>Enter to Start</p>
+      <p>Arrow Keys / WASD to Move</p>
+      <p>P to Pause | R to Restart</p>
+    </div>
+
+    <canvas id="gameCanvas"></canvas>
+
+    <script src="script.js"></script>
+  </body>
+</html>

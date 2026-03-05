@@ -1,0 +1,60 @@
+body {
+  margin: 0;
+  overflow: hidden;
+  background: #111;
+  font-family: Arial, sans-serif;
+  color: white;
+}
+
+#gameCanvas {
+  display: block;
+}
+
+#hud {
+  position: fixed;
+  width: 100%;
+  top: 10px;
+  left: 0;
+  display: flex;
+  justify-content: space-between;
+  padding: 0 20px;
+  pointer-events: none;
+}
+
+#timerWrapper,
+#stressWrapper {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 18px;
+}
+
+#stressContainer {
+  width: 200px;
+  height: 20px;
+  background: #333;
+}
+
+#stressBar {
+  height: 100%;
+  width: 0%;
+  background: red;
+  transition: width 0.1s;
+}
+
+#startScreen,
+#pauseScreen {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  background: black;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+
+#pauseScreen {
+  display: none;
+}
